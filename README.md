@@ -8,7 +8,7 @@ I build practical developer tools and automate workflows. My interests include A
 
 | Project | What it does |
 | --- | --- |
-| [CodeReady](https://github.com/jddev273/codeready) | Local CLI and MCP server that flags unfinished code patterns such as stubs, placeholder returns, and empty exception handlers. |
+| [CodeReady](https://github.com/jddev273/codeready) | Fast, deterministic code quality checks for AI coding agents. A local CLI and MCP server report actionable metrics and flag unfinished work so agents can improve code as they iterate. |
 | [Screenshot Bridge](https://github.com/jddev273/windows-to-wsl2-screenshots) | Moves Windows screenshots into WSL2 workflows and copies their paths to the clipboard. |
 | [Forkline](https://github.com/jddev273/forkline) | Demonstrates operational decision rehearsal with WebMCP agents and human approval. |
 | [ClipForge](https://github.com/jddev273/clipforge) | Windows clipboard manager with local history and ranked search. |
